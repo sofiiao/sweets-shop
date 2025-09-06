@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+body {
+    margin: 0;
+    font-family: "Sofia Sans", sans-serif;
+    background-color: rgb(255, 228, 215);
+}
+
+h1 {
+    font-size: 55px;
+    box-shadow: 5px 5px 17px 15px rgb(255, 123, 206);
+    border-radius: 1000px;
+    padding: 5px;
+    font-family: "Pacifico", cursive;
+    color: #fe3894;
+    text-shadow: -8px 8px 1px rgb(255, 220, 245);
+}
+header{
+
+    background-color: #ffb8d9;
+    align-items: center;
+     display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    flex-grow: 1;
+    justify-content: space-evenly;
+    color: black;
+    
+    
+
+}
+.mainkey{
+    text-decoration: none;
+    font-size: 30px;
+    color: black;
+    border: 2px solid rgb(253, 203, 177);
+    padding: 6px;
+    background-color: rgb(255, 215, 195);
+    border-radius: 20px;
+    color:rgb(255, 0, 162);
+    box-shadow: 1px 1px 18px 7px white, 1px 1px 20px 10px rgb(255, 76, 189);
+}
