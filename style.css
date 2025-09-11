@@ -79,7 +79,7 @@ main{
     
 }
 .info{
-    font-size: 38px;
+    font-size: 41px;
     color:rgb(221, 0, 140);
     text-shadow: -5px 5px 3px #ff94c6;
 }
@@ -95,17 +95,40 @@ h2{
     text-shadow: -4px 4px 4px #ff94c6;
 }
 .inform{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
+    
     font-size: 25px;
     color:rgb(221, 0, 140);
     text-shadow: -5px 5px 3px #ff94c6;
-    border: 3px solid #fe65ac;
+    border: 3px solid #fc8cc0;
     padding: 9px;
-    width: 450px;
+    width: 560px;
+    border-radius: 40px;
+    background-image: linear-gradient( to right, #ffa1cd, #ffd6bf, #ffa1cd); 
 }
 .catolog{
+align-items: center;
+     display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    flex-grow: 1;
+    justify-content: space-evenly;
+    color: #ed0270;
+    font-size: 25px;
+}
+.cato{
 
+}
+.picto{
+    width: 350px;
+    height: 300px;
+}
+.centerpic{
+display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.opys{
+    font-size: 25px;
+     color: #ed0270;
 }
