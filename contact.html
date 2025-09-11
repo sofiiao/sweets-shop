@@ -1,29 +1,283 @@
 <!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sweets shop</title>
-    <link rel="stylesheet" href="contact.css">
-</head>
-
-<body>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    />
+    <title>Delish — Контакти</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,100..1000;1,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <body>
     <header>
-        <h1>Delish</h1>
-        <a class="mainkey" href="index.html">Головна</a>
-        <a class="mainkey"  href="catalog.html">Каталог</a>
-        <a class="mainkey" href="special.html">Special</a>
-        <a class="mainkey"  href="contact.html">Контакти</a>
+      <h1>Delish</h1>
+
+      <a class="mainkey" href="index.html">Головна</a>
+      <a class="mainkey" href="catalog.html">Каталог</a>
+      <a class="mainkey" href="special.html">Special</a>
+      <a class="mainkey" href="contact.html">Контакти</a>
     </header>
+
     <main>
-        
+      <div class="grid">
+        <div class="card">
+          <h2>Доставка</h2>
+          <p>
+            Ми організовуємо доставку ваших солодощів по всій країні
+            або самовивіз із нашої крамниці. Деталі:
+          </p>
+          <ul class="delivery-list">
+            <li>
+              <strong>Терміни:</strong> доставка у межах міста — 1–2
+              робочих дні; по країні — 2–5 робочих днів.
+            </li>
+            <li>
+              <strong>Вартість:</strong> від 50 грн (безкоштовна при
+              замовленні від 1000 грн у межах міста).
+            </li>
+            <li>
+              <strong>Спосіб доставки:</strong> кур’єр, служби
+              доставки або самовивіз.
+            </li>
+            <li>
+              <strong>Пакування:</strong> подарункова коробка доступна
+              за запитом.
+            </li>
+          </ul>
 
+          <hr
+            style="
+              margin: 14px 0;
+              border: none;
+              border-top: 1px solid rgba(0, 0, 0, 0.06);
+            "
+          />
+
+          <h2>Як зв'язатися</h2>
+          <div class="contact-methods">
+            <div class="contact-item">
+              <strong>Телефон:</strong>
+              <a href="tel:+380501112233">+38 (050) 111-22-33</a>
+            </div>
+            <div class="contact-item">
+              <strong>Email:</strong>
+              <a href="mailto:hello@delish.com">hello@delish.com</a>
+            </div>
+            <div class="contact-item">
+              <strong>Telegram:</strong>
+              <a
+                href="https://t.me/delish_shop"
+                target="_blank"
+                rel="noopener"
+                >t.me/delish_shop</a
+              >
+            </div>
+            <div class="contact-item">
+              <strong>Адреса:</strong> вул. Солодка, 7, Київ
+            </div>
+          </div>
+
+          <hr
+            style="
+              margin: 14px 0;
+              border: none;
+              border-top: 1px solid rgba(0, 0, 0, 0.06);
+            "
+          />
+
+          <h2>Напишіть нам</h2>
+          <form id="contactForm" novalidate>
+            <div class="row">
+              <div class="col">
+                <label for="name">Ім'я</label>
+                <input
+                  id="name"
+                  type="text"
+                  placeholder="Ваше ім'я"
+                  required
+                />
+              </div>
+              <div class="col">
+                <label for="email">Email</label>
+                <input
+                  id="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <label for="topic">Тема</label>
+            <select id="topic">
+              <option>Питання про замовлення</option>
+              <option>Рекламація</option>
+              <option>Співпраця</option>
+              <option>Інше</option>
+            </select>
+
+            <label for="message">Повідомлення</label>
+            <textarea
+              id="message"
+              placeholder="Напишіть ваше повідомлення..."
+              required
+            ></textarea>
+
+            <div
+              style="
+                display: flex;
+                gap: 10px;
+                align-items: center;
+                margin-top: 8px;
+              "
+            >
+              <button type="submit" class="btn">Надіслати</button>
+              <div
+                class="note"
+                id="formFeedback"
+                aria-live="polite"
+              ></div>
+            </div>
+          </form>
+        </div>
+        <aside class="card">
+          <h2>Де нас знайти</h2>
+          <p>
+            Зайдіть у наш магазин, щоб спробувати дегустаційні сеті
+            або забрати своє замовлення.
+          </p>
+
+          <div class="map-wrap" aria-hidden="false">
+            <!-- Приклад Google Maps; заміни src на свій embed URL якщо потрібно -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.987770908147!2d30.5234009!3d50.4475854!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce5c9d0f5c2b%3A0xb0b7f3b2b2d8d0f7!2z0JrQuNGX0LIsINCa0LjRl9Cy!5e0!3m2!1suk!2sua!4v1700000000000"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+          <h2 style="margin-top: 14px">Графік роботи</h2>
+          <p class="note">
+            Пн–Пт: 09:00–19:00<br />Сб: 10:00–17:00<br />Нд: вихідний
+          </p>
+
+          <hr
+            style="
+              margin: 14px 0;
+              border: none;
+              border-top: 1px solid rgba(0, 0, 0, 0.06);
+            "
+          />
+
+          <h2>Підпишіться</h2>
+          <p class="note">
+            Отримуйте знижки та спеціальні пропозиції по email.
+          </p>
+          <form
+            id="subscribeForm"
+            style="display: flex; gap: 8px; margin-top: 8px"
+          >
+            <input
+              id="subEmail"
+              type="email"
+              placeholder="ВАШ EMAIL"
+              style="
+                padding: 10px 12px;
+                border-radius: 10px;
+                border: 1px solid #f0d5e6;
+                flex: 1;
+              "
+              required
+            />
+            <button
+              type="button"
+              id="subBtn"
+              class="btn"
+              style="
+                padding: 10px 14px;
+                background: linear-gradient(180deg, #ff9bd6, #ff3891);
+              "
+            >
+              Підписатись
+            </button>
+          </form>
+          <div
+            id="subNote"
+            class="note"
+            style="margin-top: 8px"
+          ></div>
+        </aside>
+      </div>
+
+      <footer>
+        © Delish — Солодощі з любов'ю. Тел. +38 (050) 111-22-33
+      </footer>
     </main>
-    <footer>
 
-    </footer>
-   
-</body>
+    <script>
+      // Просте керування формою — показ повідомлення
+      //   ОТримали форму і на неї додали слухач події (коли намагаєся відправити submit)
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          // робимо так, щоб сторінка не перезавантажувалась, коли натискаємо на відпр форми
+          e.preventDefault();
+          // отримуємо значення з полів введення і записуємо в змінні
+          const name = document.getElementById("name").value.trim();
+          const email = document.getElementById("email").value.trim();
+          const message = document
+            .getElementById("message")
+            .value.trim();
+          // отримали і записали в змінну поле, куди будемо вставляти повідомлення про успіх відправки
+          const feedback = document.getElementById("formFeedback");
+          // перевіряємо чи користувач заповнив всі поля, чи вони не пусті, якщо хоч одне пусте в поле фідбек висвітиться повідомлення
+          if (!name || !email || !message) {
+            feedback.textContent = "Будь ласка, заповніть усі поля.";
+            feedback.style.color = "#c23";
+            return;
+          }
+          // показуємо підтвердження, якщо перевірка справцювала й все окей
+          feedback.textContent =
+            "Дякуємо! Ми отримали ваше повідомлення і зв’яжемося з вами найближчим часом.";
+          feedback.style.color = "#2a7";
+          // очищаємо форму
+          this.reset();
+        });
 
+      // підписка
+      //   витягнули кнопку й додали одразу на неї функцію натискання
+      document
+        .getElementById("subBtn")
+        .addEventListener("click", function () {
+          //  витягнули поле з поштою і поклали в змінну
+          const email = document
+            .getElementById("subEmail")
+            .value.trim();
+          // витягнули поле, куди ставимо повідомлення про успіх
+          const note = document.getElementById("subNote");
+          //   перевірили чи емеіл є і чи в ньому є символ @
+          if (!email || !email.includes("@")) {
+            // якщо немає виводимо в поле note повідомлення з помилкою
+            note.textContent = "Введіть коректний email.";
+            note.style.color = "#c23";
+            return;
+          }
+          //   тут виводимо, що все окей
+          note.textContent = "Дякуємо за підписку!";
+          note.style.color = "#2a7";
+          //    очищаємо вручну поле з емеілом
+          document.getElementById("subEmail").value = "";
+        });
+    </script>
+  </body>
 </html>
