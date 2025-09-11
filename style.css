@@ -82,5 +82,27 @@ main{
 }
 
 h2{
-    color: #b30054;
+    color: #ffc9e2;
+    font-size: 44px;
+    border: 2px solid #ed0270;
+    padding: 9px; 
+    display: inline-block; 
+    background-image: linear-gradient( to right, #ff1884, #fe65ac, #ff1884 ); 
+    border-radius: 40px; 
+    text-shadow: -4px 4px 4px #ff94c6;
+}
+.inform{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 25px;
+    color:rgb(221, 0, 140);
+    text-shadow: -5px 5px 3px #ff94c6;
+    border: 3px solid #fe65ac;
+    padding: 9px;
+    width: 450px;
+}
+.catolog{
+    
 }
