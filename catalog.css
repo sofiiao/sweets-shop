@@ -36,7 +36,7 @@ header{
     flex-wrap: nowrap;
     flex-grow: 1;
     justify-content: space-evenly;
-    color: black;
+   
     
     
 
@@ -50,6 +50,7 @@ header{
     border-radius: 22px;
     color:rgb(255, 0, 162);
     box-shadow: 1px 1px 18px 7px white, 1px 1px 20px 10px rgb(255, 76, 189);
+    transition: 0.3s;
 }
 
 .mainkey:hover{
@@ -61,6 +62,7 @@ header{
     border-radius: 20px;
     color:rgb(255, 215, 195);
     box-shadow: 1px 1px 18px 7px rgb(255, 76, 189), 1px 1px 20px 15px white;
+    
 }
 
 
@@ -134,18 +136,23 @@ header{
 }
 
 .product-card {
-  background-color: #fff;
-  border-radius: 10px;
+  background-color: #fdfdfd;
+  border-radius: 15px;
   padding: 10px;
   text-align: center;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  height: 350px;
+  height: 355px;
   width: 300px;
+  transition: 0.3s;
 }
 
+.product-card:hover{
+    scale: 1.1;
+    box-shadow: 1px 1px 8px 5px #ffd3e7;
+}
 .product-card img {
   width: 100%;
-  height: 200px;
+  height: 210px;
 
   border-radius: 8px;
 
@@ -162,10 +169,10 @@ margin-top: 30px;
 }
 
 .product-card button {
-  background-color: #ff7f50;
+  background-color: #ff5096;
   border: none;
   padding: 6px 12px;
-  border-radius: 5px;
+  border-radius: 6px;
   color: #fff;
   cursor: pointer;
 }
@@ -186,4 +193,47 @@ margin-top: 30px;
   color: #d2691e;
   border: 1px solid #d2691e;
   border-radius: 5px;
+}
+h2{
+    color: #ffc9e2;
+    font-size: 44px;
+    border: 2px solid #ed0270;
+    padding: 9px; 
+    display: inline-block; 
+    background-image: linear-gradient( to right, #ff1884, #fe65ac, #ff1884 ); 
+    border-radius: 40px; 
+    text-shadow: -4px 4px 4px #ff94c6;
+    text-align: center;
+  
+    justify-content: center;
+    align-items: center;
+    
+}
+.h2{
+    display: flex;
+     text-align: center;
+  
+    justify-content: center;
+    align-items: center;
+}
+.cool{
+    color: #ffc9e2;
+    font-size: 44px;
+    border: 2px solid #ed0270;
+    padding: 9px; 
+    display: inline-block; 
+    background-image: linear-gradient( to right, #ff1884, #fe65ac, #ff1884 ); 
+    border-radius: 40px; 
+    text-shadow: -4px 4px 4px #ff94c6;
+    text-align: center;
+  
+    justify-content: center;
+    align-items: center;
+}
+footer { 
+    background: #b0005b; 
+    color: rgb(255, 182, 220); 
+    text-align: center; 
+    padding: 20px; 
+    margin-top: 50px;
 }
