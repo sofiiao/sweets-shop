@@ -101,7 +101,7 @@ h2{
     text-shadow: -5px 5px 3px #ff94c6;
     border: 3px solid #fc8cc0;
     padding: 9px;
-    width: 560px;
+    width: 700px;
     border-radius: 40px;
     background-image: linear-gradient( to right, #ffa1cd, #ffd6bf, #ffa1cd); 
 }
@@ -114,9 +114,19 @@ align-items: center;
     justify-content: space-evenly;
     color: #ed0270;
     font-size: 25px;
+    margin-bottom: 40px;
 }
 .cato{
-
+    box-shadow: 5px 5px 20px 20px #fc8cc0;
+    border-radius: 30px;
+    background-color: #f9d5e0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.cato:hover{
+box-shadow: 5px 5px 20px 20px #ffe8f3;
 }
 .picto{
     width: 350px;
@@ -131,4 +141,137 @@ display: flex;
 .opys{
     font-size: 25px;
      color: #ed0270;
+     box-shadow: 3px 3px 10px 10px #ed0270;
+     border-radius: 20px;
+     border: 1px solid #ed0270;
+     width: 200px;
+}
+.opys:hover{
+color: antiquewhite;
+background-color: #ff1884;
+}
+.more{
+    text-align: right;
+    color: #ed0270;
+    font-size: 25px;
+    margin-top: 6px;
+}
+.reviews { 
+    padding: 40px; 
+}
+
+.review-list {
+      display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    flex-grow: 1;
+    justify-content: space-evenly;
+     margin-top: 20px; 
+    
+    padding-top: 20px;
+    padding-bottom: 20px;
+    
+    }
+
+.review { 
+    background-color: #fa57a6; 
+    padding: 15px; 
+    border-radius: 23px; 
+    color: #f9d5e0;
+    font-size: 24px;
+    margin-right: 15px;
+    margin-left: 15px;
+}
+.review:hover{
+box-shadow: 1px 1px 10px 5px #fc8cc0; 
+
+}
+
+footer { 
+    background: #b0005b; 
+    color: rgb(255, 182, 220); 
+    text-align: center; 
+    padding: 20px; 
+}
+
+.team {
+  padding: 40px;
+  text-align: center;
+}
+
+.team-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.team-card {
+  background: #ffd3e4;
+  border-radius: 21px;
+  box-shadow: 0 2px 8px #fa57a6;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  height: 350px;
+
+}
+
+.team-card img {
+  width: 100%;
+  border-radius: 12px;
+  
+}
+
+.team-card h3 {
+font-size: 20px;
+  color: #ec839c;
+}
+
+.job{
+  color: #8c0041;
+  font-size: 18px;
+}
+infojob{
+
+}
+
+.schedule {
+  background: #fff0f0;
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+  margin: 40px auto;
+  max-width: 600px;
+}
+
+.schedule h2 {
+  margin-bottom: 20px;
+
+}
+
+.schedule table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 18px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.schedule th, .schedule td {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.schedule th {
+  background: #e67373;
+  color: white;
+  font-weight: bold;
+}
+
+.schedule tr:last-child td {
+  border-bottom: none;
 }
