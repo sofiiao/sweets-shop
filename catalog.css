@@ -148,7 +148,7 @@ header{
 
 .product-card:hover{
     scale: 1.1;
-    box-shadow: 1px 1px 8px 5px #ffd3e7;
+    box-shadow: 1px 1px 9px 6px #fccde2;
 }
 .product-card img {
   width: 100%;
